@@ -36,7 +36,7 @@ Bet $10 on the favourite, then show my open Polymarket positions.
 
 ## More
 
-- [All 32 Polymarket actions](../README.md#what-your-agent-can-do) · [Troubleshooting](../README.md#troubleshooting) · [FAQ](../README.md#faq)
+- [All 33 Polymarket actions](../README.md#what-your-agent-can-do) · [Troubleshooting](../README.md#troubleshooting) · [FAQ](../README.md#faq)
 - [Guides for other apps and agents](./README.md)
 - For agents: [AGENTS.md](../AGENTS.md)
 

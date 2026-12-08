@@ -11,7 +11,7 @@ OpenFinance handles the sign-in, the wallet and the Polymarket plumbing. No priv
 
 [![MCP](https://img.shields.io/badge/MCP-Streamable_HTTP-6d4aff?style=for-the-badge)](#quick-start)
 [![Auth](https://img.shields.io/badge/Auth-OAuth_%7C_API_key-2e5cff?style=for-the-badge)](#quick-start)
-[![Polymarket](https://img.shields.io/badge/Polymarket-32_actions-1d4ed8?style=for-the-badge)](#what-your-agent-can-do)
+[![Polymarket](https://img.shields.io/badge/Polymarket-33_actions-1d4ed8?style=for-the-badge)](#what-your-agent-can-do)
 [![Settles in pUSD on Polygon](https://img.shields.io/badge/Settles_in-pUSD_on_Polygon-8247e5?style=for-the-badge&logo=polygon&logoColor=white)](#fund-your-polymarket-wallet)
 [![License MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
 
@@ -59,7 +59,7 @@ Sign in with OpenFinance when asked, then ask: *"What are the Polymarket odds on
 | **MCP URL** | `https://api.openfinance.tech/agent/mcp` |
 | **Transport** | Streamable HTTP (hosted, nothing to install) |
 | **Sign-in** | OAuth 2.1, or the header `x-api-key: open_...` |
-| **Tool** | `polymarket`, with an `action` parameter (32 actions) |
+| **Tool** | `polymarket`, with an `action` parameter (33 actions) |
 | **Money** | pUSD on Polygon, in your Polymarket deposit wallet |
 | **Fee** | 0.25% per trade, on top of Polymarket's own fees |
 | **Works in** | Claude (web, desktop, mobile), ChatGPT, Grok, Meta Muse, OpenClaw, Hermes Agent, Cursor, VS Code, Codex, Gemini CLI, Windsurf and any MCP client |
@@ -291,7 +291,7 @@ Everything sits behind one MCP tool, `polymarket`, with an `action` parameter. A
 | 🏆 | **Traders** | `get_leaderboard` | Top traders by P&L or volume, by category and period |
 | 👛 | **Any wallet** | `get_user_positions`, `get_user_closed_positions`, `get_user_activity`, `get_user_trades`, `get_user_portfolio`, `get_user_pnl` | Positions, trades and P&L for your wallet or any trader's |
 | 🎯 | **Orders** | ✍️ `place_order`, ✍️ `place_market_order`, ✍️ `place_orders`, ✍️ `cancel`, `get_order`, `get_user_orders`, `get_order_scoring` | Limit, market and batch orders; cancel one, many, all or by market; reward scoring |
-| 💼 | **Wallet** | `get_deposit_wallet`, ✍️ `wrap_collateral`, ✍️ `withdraw_and_bridge`, ✍️ `redeem`, ✍️ `redeem_all` | Balances; convert USDC.e; cash out to other chains; claim winnings |
+| 💼 | **Wallet** | `get_deposit_wallet`, ✍️ `wrap_collateral`, ✍️ `withdraw_and_bridge`, `withdraw_status`, ✍️ `redeem`, ✍️ `redeem_all` | Balances; convert USDC.e; cash out to other chains and track it until it lands; claim winnings |
 | 🧾 | **Builder** | `get_builder_trades` | Trades attributed to OpenFinance's builder code |
 
 <details>
@@ -428,7 +428,7 @@ Check the server is reachable without a key (a `401` is expected):
 | You hold USDC.e but can't trade it | Ask your agent to convert it to pUSD (`wrap_collateral`). |
 | A withdrawal, redeem or conversion says **pending** | It was accepted and is confirming on Polymarket's relayer. Don't repeat it, or it may run twice. Check again in a minute. |
 | A pending **order** | Unlike withdrawals, a pending order was **not** placed: only its wallet setup is confirming. Place it again once that finishes. |
-| A withdrawal hasn't arrived | Polymarket's bridge delivers it. Share the transfer hash from your agent with Polymarket support. |
+| A withdrawal hasn't arrived | Ask your agent to check it (`withdraw_status`): sent isn't the same as arrived. If it says **FAILED**, or stays pending for a long time, share the transfer hash from your agent with Polymarket support. |
 | `403 EXTERNAL_RECIPIENT_NOT_ALLOWED` | Agents can only move funds between your own wallets. Send to someone else from the Wallet page on openfinance.tech. |
 | Polymarket says the region is restricted | Polymarket isn't available where you are. OpenFinance can't change that. |
 

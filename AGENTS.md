@@ -23,7 +23,7 @@ A short brief for AI agents and coding assistants. People should start with [REA
 | "limit order at N cents" | `place_order` { tokenID, price: N/100, size in shares (dollars ÷ price), side } after the user confirms. Polymarket has a minimum order size (about $1) |
 | "cancel" | `cancel` { scope: one / many / all / market } |
 | "claim my winnings" | Preview with `get_user_positions` { address: deposit wallet, redeemable: true }, then `redeem_all` {}. If USDC.e > 0, `wrap_collateral` {} as its own confirmed step |
-| "cash out" | Wrap any USDC.e first. Then `withdraw_and_bridge` { destChainId, destToken (token contract address), amount }. Omitting amount withdraws everything, so confirm it. For Solana, pass the user's Solana address (from `get_wallet_addresses`) as destRecipient |
+| "cash out" | Wrap any USDC.e first. Then `withdraw_and_bridge` { destChainId, destToken (token contract address), amount }. Omitting amount withdraws everything, so confirm it. For Solana, pass the user's Solana address (from `get_wallet_addresses`) as destRecipient. Sent is not arrived: call `withdraw_status` { bridgeAddress } with the `status.bridgeAddress` it returns until it says COMPLETED or FAILED, and don't report the cash-out as done before that |
 
 ## Rules
 
