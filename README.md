@@ -47,6 +47,20 @@ npx skills add openfinance-tech/skills -y
 https://api.openfinance.tech/agent/mcp
 ```
 
+<p>
+  <a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenFinance&connectorUrl=https%3A%2F%2Fapi.openfinance.tech%2Fagent%2Fmcp"><img alt="Add to Claude" src="https://img.shields.io/badge/Add_to_Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="32" /></a>
+  &nbsp;
+  <a href="https://chatgpt.com/plugins"><img alt="Open in ChatGPT" src="https://img.shields.io/badge/Open_in_ChatGPT-10A37F?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0yMi4yODIgOS44MjFhNiA2IDAgMCAwLS41MTYtNC45MWE2LjA1IDYuMDUgMCAwIDAtNi41MS0yLjlBNi4wNjUgNi4wNjUgMCAwIDAgNC45ODEgNC4xOGE2IDYgMCAwIDAtMy45OTggMi45YTYuMDUgNi4wNSAwIDAgMCAuNzQzIDcuMDk3YTUuOTggNS45OCAwIDAgMCAuNTEgNC45MTFhNi4wNSA2LjA1IDAgMCAwIDYuNTE1IDIuOUE2IDYgMCAwIDAgMTMuMjYgMjRhNi4wNiA2LjA2IDAgMCAwIDUuNzcyLTQuMjA2YTYgNiAwIDAgMCAzLjk5Ny0yLjlhNi4wNiA2LjA2IDAgMCAwLS43NDctNy4wNzNNMTMuMjYgMjIuNDNhNC40OCA0LjQ4IDAgMCAxLTIuODc2LTEuMDRsLjE0MS0uMDgxbDQuNzc5LTIuNzU4YS44LjggMCAwIDAgLjM5Mi0uNjgxdi02LjczN2wyLjAyIDEuMTY4YS4wNy4wNyAwIDAgMSAuMDM4LjA1MnY1LjU4M2E0LjUwNCA0LjUwNCAwIDAgMS00LjQ5NCA0LjQ5NE0zLjYgMTguMzA0YTQuNDcgNC40NyAwIDAgMS0uNTM1LTMuMDE0bC4xNDIuMDg1bDQuNzgzIDIuNzU5YS43Ny43NyAwIDAgMCAuNzggMGw1Ljg0My0zLjM2OXYyLjMzMmEuMDguMDggMCAwIDEtLjAzMy4wNjJMOS43NCAxOS45NWE0LjUgNC41IDAgMCAxLTYuMTQtMS42NDZNMi4zNCA3Ljg5NmE0LjUgNC41IDAgMCAxIDIuMzY2LTEuOTczVjExLjZhLjc3Ljc3IDAgMCAwIC4zODguNjc3bDUuODE1IDMuMzU0bC0yLjAyIDEuMTY4YS4wOC4wOCAwIDAgMS0uMDcxIDBsLTQuODMtMi43ODZBNC41MDQgNC41MDQgMCAwIDEgMi4zNCA3Ljg3MnptMTYuNTk3IDMuODU1bC01LjgzMy0zLjM4N0wxNS4xMTkgNy4yYS4wOC4wOCAwIDAgMSAuMDcxIDBsNC44MyAyLjc5MWE0LjQ5NCA0LjQ5NCAwIDAgMS0uNjc2IDguMTA1di01LjY3OGEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3bTIuMDEtMy4wMjNsLS4xNDEtLjA4NWwtNC43NzQtMi43ODJhLjc4Ljc4IDAgMCAwLS43ODUgMEw5LjQwOSA5LjIzVjYuODk3YS4wNy4wNyAwIDAgMSAuMDI4LS4wNjFsNC44My0yLjc4N2E0LjUgNC41IDAgMCAxIDYuNjggNC42NnptLTEyLjY0IDQuMTM1bC0yLjAyLTEuMTY0YS4wOC4wOCAwIDAgMS0uMDM4LS4wNTdWNi4wNzVhNC41IDQuNSAwIDAgMSA3LjM3NS0zLjQ1M2wtLjE0Mi4wOEw4LjcwNCA1LjQ2YS44LjggMCAwIDAtLjM5My42ODF6bTEuMDk3LTIuMzY1bDIuNjAyLTEuNWwyLjYwNyAxLjV2Mi45OTlsLTIuNTk3IDEuNWwtMi42MDctMS41WiIvPjwvc3ZnPg==" height="32" /></a>
+  &nbsp;
+  <a href="https://grok.com/connectors"><img alt="Open in Grok" src="https://img.shields.io/badge/Open_in_Grok-000000?style=for-the-badge&logo=x&logoColor=white" height="32" /></a>
+  &nbsp;
+  <a href="https://cursor.com/en/install-mcp?name=openfinance-tech&config=eyJ1cmwiOiJodHRwczovL2FwaS5vcGVuZmluYW5jZS50ZWNoL2FnZW50L21jcCJ9"><img alt="Add to Cursor" src="https://cursor.com/deeplink/mcp-install-dark.svg" height="32" /></a>
+  &nbsp;
+  <a href="https://insiders.vscode.dev/redirect/mcp/install?name=openfinance-tech&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.openfinance.tech%2Fagent%2Fmcp%22%7D"><img alt="Install in VS Code" src="https://img.shields.io/badge/Install_in_VS_Code-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="32" /></a>
+</p>
+
+Claude, Cursor and VS Code fill in the server for you. ChatGPT and Grok can't yet, so their buttons open the right page and you paste the address above.
+
 Sign in with OpenFinance when asked, then ask: *"What are the Polymarket odds on the next Fed rate decision?"* That's it. [Step-by-step for each app →](#quick-start)
 
 > [!IMPORTANT]
@@ -150,10 +164,13 @@ flowchart LR
 
 ### 🟠 Trade Polymarket with Claude (web, desktop and mobile)
 
-1. On claude.ai, open **Settings → Connectors** and click **Add custom connector**.
-2. Name: `OpenFinance`. URL: `https://api.openfinance.tech/agent/mcp`.
-3. Click **Add**, then **Connect**, and approve the connection on OpenFinance.
-4. In a chat, open the tools menu and switch **OpenFinance** on.
+<a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenFinance&connectorUrl=https%3A%2F%2Fapi.openfinance.tech%2Fagent%2Fmcp"><img alt="Add to Claude" src="https://img.shields.io/badge/Add_to_Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="32" /></a>
+
+1. Click **Add to Claude**. Claude opens **Add custom connector** with the name `OpenFinance` and the URL filled in.
+2. Click **Add**, then **Connect**, and approve the connection on OpenFinance.
+3. In a chat, open the tools menu and switch **OpenFinance** on.
+
+No button? On claude.ai open **Customize → Connectors**, click **Add custom connector** and paste `https://api.openfinance.tech/agent/mcp`.
 
 The connector then works in the Claude web, desktop and mobile apps. Custom connectors are available on Claude's paid plans.
 
@@ -161,11 +178,14 @@ The connector then works in the Claude web, desktop and mobile apps. Custom conn
 
 ### 🟢 Trade Polymarket with ChatGPT
 
-1. Open **Settings → Apps & Connectors**. If you don't see **Create**, turn on **Developer mode** under **Advanced settings**.
-2. Click **Create**. Name: `OpenFinance`. URL: `https://api.openfinance.tech/agent/mcp`. Authentication: **OAuth**.
-3. Sign in to OpenFinance and approve. In a new chat, pick **OpenFinance** from the tools menu.
+<a href="https://chatgpt.com/plugins"><img alt="Open in ChatGPT" src="https://img.shields.io/badge/Open_in_ChatGPT-10A37F?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0yMi4yODIgOS44MjFhNiA2IDAgMCAwLS41MTYtNC45MWE2LjA1IDYuMDUgMCAwIDAtNi41MS0yLjlBNi4wNjUgNi4wNjUgMCAwIDAgNC45ODEgNC4xOGE2IDYgMCAwIDAtMy45OTggMi45YTYuMDUgNi4wNSAwIDAgMCAuNzQzIDcuMDk3YTUuOTggNS45OCAwIDAgMCAuNTEgNC45MTFhNi4wNSA2LjA1IDAgMCAwIDYuNTE1IDIuOUE2IDYgMCAwIDAgMTMuMjYgMjRhNi4wNiA2LjA2IDAgMCAwIDUuNzcyLTQuMjA2YTYgNiAwIDAgMCAzLjk5Ny0yLjlhNi4wNiA2LjA2IDAgMCAwLS43NDctNy4wNzNNMTMuMjYgMjIuNDNhNC40OCA0LjQ4IDAgMCAxLTIuODc2LTEuMDRsLjE0MS0uMDgxbDQuNzc5LTIuNzU4YS44LjggMCAwIDAgLjM5Mi0uNjgxdi02LjczN2wyLjAyIDEuMTY4YS4wNy4wNyAwIDAgMSAuMDM4LjA1MnY1LjU4M2E0LjUwNCA0LjUwNCAwIDAgMS00LjQ5NCA0LjQ5NE0zLjYgMTguMzA0YTQuNDcgNC40NyAwIDAgMS0uNTM1LTMuMDE0bC4xNDIuMDg1bDQuNzgzIDIuNzU5YS43Ny43NyAwIDAgMCAuNzggMGw1Ljg0My0zLjM2OXYyLjMzMmEuMDguMDggMCAwIDEtLjAzMy4wNjJMOS43NCAxOS45NWE0LjUgNC41IDAgMCAxLTYuMTQtMS42NDZNMi4zNCA3Ljg5NmE0LjUgNC41IDAgMCAxIDIuMzY2LTEuOTczVjExLjZhLjc3Ljc3IDAgMCAwIC4zODguNjc3bDUuODE1IDMuMzU0bC0yLjAyIDEuMTY4YS4wOC4wOCAwIDAgMS0uMDcxIDBsLTQuODMtMi43ODZBNC41MDQgNC41MDQgMCAwIDEgMi4zNCA3Ljg3MnptMTYuNTk3IDMuODU1bC01LjgzMy0zLjM4N0wxNS4xMTkgNy4yYS4wOC4wOCAwIDAgMSAuMDcxIDBsNC44MyAyLjc5MWE0LjQ5NCA0LjQ5NCAwIDAgMS0uNjc2IDguMTA1di01LjY3OGEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3bTIuMDEtMy4wMjNsLS4xNDEtLjA4NWwtNC43NzQtMi43ODJhLjc4Ljc4IDAgMCAwLS43ODUgMEw5LjQwOSA5LjIzVjYuODk3YS4wNy4wNyAwIDAgMSAuMDI4LS4wNjFsNC44My0yLjc4N2E0LjUgNC41IDAgMCAxIDYuNjggNC42NnptLTEyLjY0IDQuMTM1bC0yLjAyLTEuMTY0YS4wOC4wOCAwIDAgMS0uMDM4LS4wNTdWNi4wNzVhNC41IDQuNSAwIDAgMSA3LjM3NS0zLjQ1M2wtLjE0Mi4wOEw4LjcwNCA1LjQ2YS44LjggMCAwIDAtLjM5My42ODF6bTEuMDk3LTIuMzY1bDIuNjAyLTEuNWwyLjYwNyAxLjV2Mi45OTlsLTIuNTk3IDEuNWwtMi42MDctMS41WiIvPjwvc3ZnPg==" height="32" /></a>
 
-Custom connectors need a ChatGPT plan that supports them (Plus, Pro, Business, Enterprise or Edu).
+1. Click **Open in ChatGPT** (it opens chatgpt.com/plugins), select **+**, then **Add custom MCP server**.
+2. Name: `OpenFinance`. Server URL: `https://api.openfinance.tech/agent/mcp`. Authentication: **OAuth**.
+3. Select **I understand and want to continue**, then **Create as a plugin**, and sign in to OpenFinance.
+4. In a chat, type `@` and pick **OpenFinance**.
+
+If you don't see **Add custom MCP server**, turn on **Developer mode** under **Settings → Security and login**. Workspace admins may need to allow custom MCP servers.
 
 [Full ChatGPT guide →](./docs/chatgpt.md)
 
@@ -189,7 +209,9 @@ Or copy [`examples/cursor/mcp.json`](./examples/cursor/mcp.json) to `~/.cursor/m
 
 ### ✖️ Trade Polymarket with Grok (grok.com and Grok CLI)
 
-1. Open **grok.com/connectors**, click **New Connector**, then **Custom**.
+<a href="https://grok.com/connectors"><img alt="Open in Grok" src="https://img.shields.io/badge/Open_in_Grok-000000?style=for-the-badge&logo=x&logoColor=white" height="32" /></a>
+
+1. Click **Open in Grok** (it opens grok.com/connectors), click **New Connector**, then **Custom**.
 2. Name it `OpenFinance`, paste `https://api.openfinance.tech/agent/mcp` and complete the sign-in.
 3. Test it: *"List the OpenFinance tools. Do not place any orders."*
 

@@ -8,7 +8,9 @@
 
 First create your account at [openfinance.tech](https://openfinance.tech); your wallets are created for you.
 
-1. Open **grok.com/connectors**, click **New Connector**, then **Custom**.
+<a href="https://grok.com/connectors"><img alt="Open in Grok" src="https://img.shields.io/badge/Open_in_Grok-000000?style=for-the-badge&logo=x&logoColor=white" height="32" /></a>
+
+1. Click **Open in Grok** (it opens grok.com/connectors), click **New Connector**, then **Custom**.
 2. Name it `OpenFinance`, paste `https://api.openfinance.tech/agent/mcp` and complete the sign-in.
 3. Test it: *"List the OpenFinance tools. Do not place any orders."*
 

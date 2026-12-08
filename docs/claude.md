@@ -8,10 +8,13 @@
 
 First create your account at [openfinance.tech](https://openfinance.tech); your wallets are created for you.
 
-1. On claude.ai, open **Settings → Connectors** and click **Add custom connector**.
-2. Name: `OpenFinance`. URL: `https://api.openfinance.tech/agent/mcp`.
-3. Click **Add**, then **Connect**, and approve the connection on OpenFinance.
-4. In a chat, open the tools menu and switch **OpenFinance** on.
+<a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OpenFinance&connectorUrl=https%3A%2F%2Fapi.openfinance.tech%2Fagent%2Fmcp"><img alt="Add to Claude" src="https://img.shields.io/badge/Add_to_Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="32" /></a>
+
+1. Click **Add to Claude**. Claude opens **Add custom connector** with the name `OpenFinance` and the URL filled in.
+2. Click **Add**, then **Connect**, and approve the connection on OpenFinance.
+3. In a chat, open the tools menu and switch **OpenFinance** on.
+
+No button? On claude.ai open **Customize → Connectors**, click **Add custom connector** and paste `https://api.openfinance.tech/agent/mcp`.
 
 The connector then works in the Claude web, desktop and mobile apps. Custom connectors are available on Claude's paid plans.
 
