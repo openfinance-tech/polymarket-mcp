@@ -131,7 +131,7 @@ Sign in with OpenFinance when asked, then ask: *"What are the Polymarket odds on
 | Hyperliquid perps (including stock and FX perps) and memecoins in the same account | ❌ | ✅ |
 
 > [!NOTE]
-> **Where others are ahead.** A local open-source server keeps your key on your own machine, and you can read its code and browse markets without an account. OpenFinance is hosted and closed source, signs on its servers, and has one key per account with no read-only scope yet. It also doesn't support Kalshi, doesn't enforce trade-size limits on the server, and charges 0.25% per Polymarket trade on top of Polymarket's fees. Your agent can build a paper-trading system for you (see [Paper trading](#paper-trading)).
+> **Where others are ahead.** A local open-source server keeps your key on your own machine, and you can read its code and browse markets without an account. OpenFinance is hosted and closed source, and signs on its servers. It also doesn't support Kalshi, doesn't enforce trade-size limits on the server, and charges 0.25% per Polymarket trade on top of Polymarket's fees. Your agent can build a paper-trading system for you (see [Paper trading](#paper-trading)).
 >
 > <sub>"Typical open-source local server" is based on the READMEs of popular open-source Polymarket MCP servers, checked in November 2026.</sub>
 
