@@ -296,7 +296,7 @@ Polymarket trades from a **deposit wallet**, a smart-contract wallet that holds 
 > Send only **pUSD on Polygon**, and only to the **deposit wallet**, not your main OpenFinance address. pUSD on your main address can't be used for trading until it's moved over, and other tokens or networks may be lost. (USDC.e on Polygon can be converted with `wrap_collateral`.)
 
 > [!TIP]
-> Winnings and bridged-in funds can arrive as **USDC.e**. Ask your agent to convert them to pUSD (`wrap_collateral`, gas-free). To cash out, ask it to withdraw: `withdraw_and_bridge` sends pUSD to your own wallet on a chain and token that Polymarket's bridge supports (such as Ethereum, Base, Arbitrum or Solana), gas-free. Polymarket's bridge may charge its own fees.
+> Winnings from new markets arrive as pUSD. Older markets pay out in **USDC.e**, and some bridged-in funds arrive as USDC.e too. Ask your agent to convert it to pUSD (`wrap_collateral`, gas-free). To cash out, ask it to withdraw: `withdraw_and_bridge` sends pUSD to your own wallet on a chain and token that Polymarket's bridge supports (such as Ethereum, Base, Arbitrum or Solana), gas-free. Polymarket's bridge may charge its own fees.
 
 ---
 
@@ -421,7 +421,7 @@ See more in the [blueprint gallery](https://openfinance.tech/mainframe).
 Read-only scripts that connect with your API key, search Polymarket and print the top markets with their odds. They never place orders.
 
 ```bash
-export OPENFINANCE_API_KEY="open_..."   # from openfinance.tech → External AI
+export OPENFINANCE_API_KEY="open_..."   # from openfinance.tech → External AI (a Read only key is enough)
 
 # TypeScript
 cd examples/typescript && npm install && npx tsx list-markets.ts "bitcoin"
@@ -444,7 +444,8 @@ Check the server is reachable without a key (a `401` is expected):
 
 | Problem | Fix |
 |---|---|
-| `401 Unauthorized` | Not signed in, or the key is wrong. Re-run your app's sign-in, or copy the key again from **External AI** (it starts with `open_`). |
+| `401 Unauthorized` | Not signed in, or the key is wrong. Re-run your app's sign-in, or check the key (it starts with `open_`). A key is shown only once, so if you've lost it, create a new one on **External AI**. |
+| `403 read_only_key` | You connected with a read-only key. Reads work; orders, redeems and withdrawals need a full-access key. |
 | The tools don't appear | Most apps read MCP settings at startup. Fully quit and reopen, or reload the servers. |
 | An order is rejected for funds | Orders spend pUSD in your deposit wallet, not your main wallet. Ask *"What's my Polymarket deposit wallet and balance?"* and fund it. |
 | You hold USDC.e but can't trade it | Ask your agent to convert it to pUSD (`wrap_collateral`). |

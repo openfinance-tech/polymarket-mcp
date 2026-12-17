@@ -29,7 +29,7 @@ A short brief for AI agents and coding assistants. People should start with [REA
 
 1. **Confirm every write.** Before any order, cancel, redeem, conversion or withdrawal, show the user a summary (market, outcome, side, amount, price, fees, destination) and wait for their explicit go-ahead (for example "confirm" or "yes") in the current conversation.
 2. **Funds only move between the user's own wallets.** The server refuses any other recipient with `403 EXTERNAL_RECIPIENT_NOT_ALLOWED`. Don't look for another route. Sending to someone else happens on the Wallet page at openfinance.tech, with an authenticator code.
-3. **Orders spend pUSD in the deposit wallet**, not the user's main wallet. Call `get_deposit_wallet` first. Only send pUSD on Polygon to it directly. Winnings and bridged-in funds can arrive as USDC.e: convert with `wrap_collateral`.
+3. **Orders spend pUSD in the deposit wallet**, not the user's main wallet. Call `get_deposit_wallet` first. Only send pUSD on Polygon to it directly. Winnings from older markets and some bridged-in funds arrive as USDC.e: convert with `wrap_collateral`. New markets pay out pUSD.
 
 Install the matching skill for deeper rules: `npx skills add openfinance-tech/skills -y` (`openfin-polymarket`).
 4. **"Pending" is not failure.** If a withdrawal, redeem or conversion returns `status: "pending"` with `doNotResubmit: true`, don't call it again; check with a read a minute later. A pending **order** was not placed: only its approvals are confirming, so place it again once they finish. `status: "failed"` (HTTP 502) means nothing moved and it's safe to retry.

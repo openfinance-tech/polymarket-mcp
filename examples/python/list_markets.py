@@ -81,7 +81,7 @@ async def main(query):
     async with connect(URL, {"x-api-key": key}) as (read, write):
         async with ClientSession(read, write) as session:
             await session.initialize()
-            res = await session.call_tool("polymarket", {"action": "search", "query": query, "limit": 5})
+            res = await session.call_tool("polymarket", {"action": "search", "query": query})
             text = "\n".join(getattr(c, "text", "") for c in res.content)
             is_error = getattr(res, "is_error", getattr(res, "isError", False))  # 2.x / 1.x
             print(text if is_error else "\n".join(render(text)))
