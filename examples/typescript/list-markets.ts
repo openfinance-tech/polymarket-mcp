@@ -56,7 +56,7 @@ async function main(): Promise<void> {
     process.exit(1);
   }
 
-  const res = await client.callTool({ name: "polymarket", arguments: { action: "search", query, limit: 5 } });
+  const res = await client.callTool({ name: "polymarket", arguments: { action: "search", query } });
   const text = (res.content as { type: string; text?: string }[]).map((c) => c.text ?? "").join("\n");
   console.log(res.isError ? text : render(text).join("\n"));
   await client.close();
